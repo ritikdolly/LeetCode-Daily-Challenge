@@ -42,31 +42,31 @@ public class ProductofLastKNumbers {
 
     // Approach 2: Using a list to store the prefix products and calculating the
     // product of the last k numbers when requested.
-    class ProductOfNumbers {
-        List<Integer> prefixProducts;
+    // class ProductOfNumbers {
+    //     List<Integer> prefixProducts;
 
-        public ProductOfNumbers() {
-            prefixProducts = new ArrayList<>();
-            prefixProducts.add(1);
-        }
+    //     public ProductOfNumbers() {
+    //         prefixProducts = new ArrayList<>();
+    //         prefixProducts.add(1);
+    //     }
 
-        public void add(int num) {
-            if (num == 0) {
-                prefixProducts.clear();
-                prefixProducts.add(1);
-            } else {
-                prefixProducts.add(prefixProducts.get(prefixProducts.size() - 1) * num);
-            }
-        }
+    //     public void add(int num) {
+    //         if (num == 0) {
+    //             prefixProducts.clear();
+    //             prefixProducts.add(1);
+    //         } else {
+    //             prefixProducts.add(prefixProducts.get(prefixProducts.size() - 1) * num);
+    //         }
+    //     }
 
-        public int getProduct(int k) {
-            int n = prefixProducts.size();
-            if (k >= n) {
-                return 0;
-            }
-            return prefixProducts.get(n - 1) / prefixProducts.get(n - k - 1);
-        }
-    }
+    //     public int getProduct(int k) {
+    //         int n = prefixProducts.size();
+    //         if (k >= n) {
+    //             return 0;
+    //         }
+    //         return prefixProducts.get(n - 1) / prefixProducts.get(n - k - 1);
+    //     }
+    // }
 
     public static void main(String[] args) {
         ProductofLastKNumbers productOfNumbers = new ProductofLastKNumbers();

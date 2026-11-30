@@ -1,6 +1,7 @@
 // DAte: 28-11-2026
 // 3947. Maximum Number of Items From Sale II
 // https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/description/?envType=daily-question&envId=2026-11-28
+
 import java.util.Arrays;
 public class MaxNoofItemsFromSaleII {
 
