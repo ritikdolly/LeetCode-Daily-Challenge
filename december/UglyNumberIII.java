@@ -12,7 +12,7 @@ public class UglyNumberIII {
 
         // Find GCD using Euclidean Algorithm
         long gcd(long a, long b) {
-            if (b == 0) {
+            if (b == 0) {1202. Smallest String With Swaps
                 return a;
             }
 
